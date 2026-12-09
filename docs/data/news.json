@@ -1,284 +1,5 @@
 [
   {
-    "ts": "2026-10-02T08:54:21",
-    "feeds": [
-      {
-        "name": "はてなブックマーク 人気記事",
-        "items": [
-          {
-            "title": "娘が嫁に行っちゃったよ〜",
-            "link": "https://anond.hatelabo.jp/20261001212553"
-          },
-          {
-            "title": "つづ井さんのご自愛ください・第9話　月経 | アサコミ",
-            "link": "https://asacomi.jp/episodes/f98bfba19f06a"
-          },
-          {
-            "title": "「キモいから警告して良い」のか？　――警察によるSNS警告について｜架神恭介",
-            "link": "https://note.com/cagami/n/n56dae26c00a5"
-          },
-          {
-            "title": "【独自第8弾】陸自の思想調査問題　防衛省、文書の存在自体の回答拒否　男性弁護士の開示請求に　文書「不存在」とはせず｜熊本日日新聞社",
-            "link": "https://kumanichi.com/articles/2041836"
-          },
-          {
-            "title": "トランプ氏、習氏に「高市首相と対話を」と促していた…９月の米中首脳会談で「首相は強いリーダーだ」とも",
-            "link": "https://www.yomiuri.co.jp/politics/20261001-GYT1T00469/"
-          }
-        ]
-      },
-      {
-        "name": "東北地方のニュース",
-        "items": [
-          {
-            "title": "東北3県の地銀、経営統合協議へ 総資産13兆円、地域最大規模に（共同通信） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YTENvTDVCZm1pNE84dFYwbzdoRWxvaENoQm1UTEI5b1JkTDlTcmcxNWVyM1ZuTFhDODZ6YlJEOGQ4akRBZXJSTnJxcElqSWpYODUyYVBGbFZNQzZiU2l2ZURpTUV6aUlNTHhRMUNyWk5mYklseFdNUmJFSU5wZGM?oc=5"
-          },
-          {
-            "title": "東北3県の地銀が統合協議 青森みちのく・岩手・秋田 - 日本経済新聞",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEM1hTekotdndnX1ZpM3NaZGF3MHJNVGZrcUgxTkszRnl6NHVGYXRITzU1VmZLZVRMNTZBczg2ME42NThTVXRuMTZMTHZDM3F0a09ObU9fMFpyRkw3bXhfb3BxM3ZWbXRaMmhZYg?oc=5"
-          },
-          {
-            "title": "青森みちのく・岩手・秋田の３銀行、経営統合へ協議開始…実現すれば東北最大級の地銀グループに - 読売新聞",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE41OFpJc0RFU3EyTUkzckpybjdDY3Q0VVBiN2FRS3RCb2p3QU4wdVVaMTU2c0dxN3NaX1JqLWJTWk5jNWNrQ0dzUk56U2pOLUtSbkNndXgtYjJqbVNUekFVLVR2dFk?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "宮城県のニュース",
-        "items": [
-          {
-            "title": "青森県、岩手県、宮城県で最大震度2の地震 青森県・五戸町、青森南部町、岩手県・宮古市、盛岡市、矢巾町 - Infoseek",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kOVZiejdHSmJIQjdNYm01Y2pqTnZOdGkydWFaYWJkU1BNS3RLVmtqSDBoSTV3QVNaWDJ3MncwZDdlRVcySFliQlBNbldqUXFrS0owcUExM2RSbDZz?oc=5"
-          },
-          {
-            "title": "【地震】宮城県内で震度1 千葉県北東部を震源とする最大震度3の地震が発生 津波の心配なし（khb東日本放送） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBvOWRINERVY3RQdmxOY1V2MFNwRWdrSHd3VTBOdXJRbW52T3YwdkpieHU0UE1EdkNiSXhNaFhOdnlSMUZzN0dXN2FyWnRGV0dVUlIzVXdvbVBUZ1plZmV4MUZsQUNRTkdnNVdPWE5jTGRCVXB4UkVZbkhnQVVyTEk?oc=5"
-          },
-          {
-            "title": "【地震】宮城県内で震度2 三陸沖を震源とする最大震度2の地震が発生 津波の心配なし - au Webポータル",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tY1lqYjdqZzd5T2lzMVBRd1Z1V1U5dm8tX0p4dVZDQW9VeklSbmNlMldxOEhYV2FWdlMyOXNKRE1FeW9EdEtxLUtfMkV6ZF9rYkdmLTh3OWVKSVlGVU9ZcTVTTVdWdk95bjFvdU93?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "仙台市のニュース",
-        "items": [
-          {
-            "title": "仙台市宮城野区のカフェが12月19日をもって閉店に - kahoku.news",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50Nkk1Sk1QM1BOYm04Vkk5ZHJqX3NEX0RFZDJQY01Ua2I5Z00wN2ZZMWhTUzVEUENuTm4zV2xFNEUxYzNyVS1mSkRzaGlMNWpOX1ZaeUx2b0xHQ1E3MXBMdmFR?oc=5"
-          },
-          {
-            "title": "鳥井原交差点付近で５０代男性が乗用車にはねられる 意識不明の状態で搬送 仙台 - TBS NEWS DIG",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oRlhZSTJBMy11MnN6TXF0Tl9FT3VRdnNaYTZGRnhndEJOSHNXSzhDSDhnaXZ1Nm9Zb09mTW1vMXZRZHNQOFFETVpwcXp5Z25EbEN0bkhrc09VdFRMbEU4aDlRMkJQU2s?oc=5"
-          },
-          {
-            "title": "【太白区】『藤本タツキ17-26』POPUPを、2026年10月7日-11月8日に開催！ - kahoku.news",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02a3FyX1UzNHN0dDUyOFFMbnhhVk1UYUkwSWRjSEFoWFZ3ZW5GWXBpNWJRSUQwUUprTS1VMUZ5UURRS093OHZTTThzT2JJVE1iQ1Vza0JLUU1DRnhoUzl0NkdR?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "名取市のニュース",
-        "items": [
-          {
-            "title": "「古墳の名取」売り込み 市内に６０基 ガイドブックや散策催し - 読売新聞",
-            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KaXBNZTVQbk5qdlJxaGVmSk5kc3ZtNDNjUVRLOU53a0ktcWhBeE9fbXFqdFdPd00xZVU4Tkp4MkZxS2UtdkJLSHJaNzZIUklqVWJRdV9kbm9Tdkx4b0tuTWNvZUtHUDU5UGNsc0lFY0EwUQ?oc=5"
-          },
-          {
-            "title": "10月から事業主に義務化 名取市もカスハラ対策の基本方針策定＜宮城・名取＞（ミヤギテレビ） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rRk9LQWcwLWhfMVVyemRSUUVkcTBhVTIxeVpzMDBUU0VhWGptMzdZZ3lUVzdqYS10ZGZ6RXNBTzFVc1NsUTBiemlXN2NaVFcyTGI3N2pMdVVsdWVNZWdGTGlFX0J6UUkzYzRWTmd4bDZueFo2Rjc2MDBjdHYzSXM?oc=5"
-          },
-          {
-            "title": "作業車が信号機に衝突し横転 運転男性けが無し 宮城・名取市（khb東日本放送） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mdk95b2o5VEVzSEd6ZWxESFFWRjRWeFdwTFRad2xveHRVSm9IWmdSZG55eDRLSGtKRkNENFRrd09BdmhveDJkZkZzckpqRlhjNlVibncwby1BaFJzU2ViN1VadnJTZURkTGJDcThONkp6d0RGYnhOeGlOOW5SR28?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "八幡平市のニュース",
-        "items": [
-          {
-            "title": "八幡平ハイツの今日・明日の天気 週末の天気・紫外線情報【お出かけスポット天気】 - tenki.jp",
-            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBkdFFHWlFra2J1U0thZlJ2Zlg4aEtOT3MwWXZvNTlWZGJpMDdTamxfNk0wOTBzVUVrLVRwOFZzcXVvWHdsMTlvNll5ZFAwbTJG?oc=5"
-          },
-          {
-            "title": "総合劇集団俳優館と音楽劇、八幡平市の小学校 10月5日、住民ら招き鑑賞会 - 岩手日報",
-            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1LaHZLOGFxOFNPUDV1SjVrWWg0aWhpWHFCcFdnN291VFBLV0RZSHQ2X3pFbnNNWHJSMmdnLUI5cDV3NW1rRmpNWHo4MkgwQVVPTm5zVWNFWkNfZ3pObjdPcQ?oc=5"
-          },
-          {
-            "title": "アジア競技大会 「ローイング」男子フォア決勝 津志田匠太郎選手（岩手・八幡平市出身）選出の日本代表は5位 - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rWFAxNUJWSmt2TEV4ZnprUW5DWkUzeHlzOVZMQ2d4RTJyOERmZjlsY0p5SXJQYUpBSE5DUWNSNDNJcHZfQk04MVUzODhCWFZtV2dkcER5TU1ReFE1QmpjbDhBOXRLWEFDWWhpVDRoWVlma1YwdHFQVXJUc0hfZ3c?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "停電情報",
-        "items": [
-          {
-            "title": "宇都宮市の停電は復旧 一時3500世帯停電 - shimotsuke.co.jp",
-            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Vd09EXzNpTk9XYk5VNUgxaVYtXzV2b1FudmVCLXlZcTRGX2w5bnpPbS12VlA0UVJwcENxNjhPYUw4ekpYTktBUXB4YlhzSGNDSGdjcUtsQmNvaFE?oc=5"
-          },
-          {
-            "title": "【ヤフコメで話題】「防災用品の備え直し」「地震や停電への不安」 - 災害への備えを見直す声が広がる - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5xcnJqUFFCb25FVXRwNFo1MDFUQ3RKd1phZkp1dl9RdkdNempnZ1FRX0dZZW1tT0toZ1JQVldybWJQUEt5aUNyUElqRGlMejlNTEJyMkRVWjJPSk9xTVc4UF96NmFzSVJqc1lKeHdqQVVsaUJrb2pFakg1Vjl6b2M?oc=5"
-          },
-          {
-            "title": "停電が頻発していたデリーで電力損失率を50％から5％へ改善した方法 - GIGAZINE",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85Q1Y4eXBNT0xfNkNiNENEOW9XMkswdm1ZRmJOM1VmZjcyUlNQRUxSWDFJWjY0ZUkzZlgyWlVFQ3gza1J0V085WkU1RjBmUHRSa2IwSGctTUFmN3pkXzhfdFVIdHlIOUpkdUE?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "電柱・配電",
-        "items": [
-          {
-            "title": "10月から電気代15％アップ 政府の補助金終了、送配電網料金引き上げで ガス代も13％増 - 東京新聞",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBjWWo4bkFaOUNESHFyR0NVNzg1dWRYMGtEX2c2UFdISHpDMXY2b2pEUWg0S1lQN2xVZ3ppTG4tYmtRbmNwNVhNVGJFUXN6ck50a2ZF?oc=5"
-          },
-          {
-            "title": "軽自動車が電柱に衝突 運転男性が意識不明 病気で意識を失った可能性も 仙台・泉区 - khb東日本放送",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4wblE2dFdPcE96Qmh0bHZROS02cndxVnNTWmhTTTg2aE9kWHZacTV2dkRZYm8xRXY3MC1KdFBLYVBEaExKMzY3cDNTVU03ajA?oc=5"
-          },
-          {
-            "title": "四国電力送配電19歳社員の転落死 所持品から遺書…先輩社員からの暴言などパワハラを訴える記述も 徳島 - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPSm9sakNZUi1zUU8xUUZhUG1BVi00VENxdDV6VERJb04wdHh2WnpKRTc3eDBpeVBJNmZfeDlGYTJBSWhjQzdqenFfbnZ6Qm85NTVoNkp3a1Y2VzdCNWN1MUZhcENXY1hnLTdWVEYtRnRnZWoyOFJvazBRcXVHalU?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "東北電力",
-        "items": [
-          {
-            "title": "東北電力11月分電気料金過去最高の見通し 平均的な家庭で初の9000円超え（ABA青森朝日放送） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10enJGclhUOS1tNHBxMzdZUGI0UGlHcUpzNXpqMXNxckRqalVsS2I3RGhrMmEzdmplVTlkRkJaTzNHNHMtb0JqeUJNRjdCcVhsSDg5T2hBOF82YThCOVIwUjVQamxFSXJLY2xES0R5YWlJVVhtd0VaMWRaOXB4eU0?oc=5"
-          },
-          {
-            "title": "プレスリリース：［東北電力・東北電力ネットワーク］2027年度内定式を開催しました（PR TIMES） - 毎日新聞",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9tblRYWXlNVWlTRUFhTG1uc0lzZ3c4dlN3MTh3LTNMeE93YXhyMk9jRXJsUHR6elRGSDhQSWplSEVpbEtQQU9kZXYwb2ROcjB5bU9aWnIyN0tXalc3cE9IV21DUEFiaXY1?oc=5"
-          },
-          {
-            "title": "一般家庭平均モデルの11月分電気料金は9600円程度 東北電力1996年以降で最高額の見通し 福島 - TVer",
-            "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE43MWROVVNUY2VYVVItc3d2QXpTS3ZPSUtKa3A3ck85Y0RTdS1fdlg5V3JhNGU0UXFQRjVPcjNQTXRwWWloZmlSbEhOSQ?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "ドラゴンクエスト",
-        "items": [
-          {
-            "title": "しまむら×『ドラクエ』コラボグッズの全ラインナップ公開！アパレルやカー用品など100種超え、受注生産販売も決定 2枚目の写真・画像 - インサイド",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4dmdnMjBKQVlsVklZRXNuSXZIT2RBd1dYMEVhX0hMOW05ZGx4bmN2VEZ0YUFHc0RYYnREWFpRMEpNSk1oUWZwbXdkcE03SE1LR2dBQnVnOVRGTXBKbEVHTVpYTXhJSnp3WWxqMU8zeGxoeTBqd00xRVNn?oc=5"
-          },
-          {
-            "title": "「転売ヤーの餌か」→「受注販売します」しまむら×ドラクエコラボに“神対応”とファン歓喜 SNS「いっぱい買います」「絶望してました」（オトナンサー） - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Ob2xKRUhEaG15M2xpWGNjVklheFE0ZVdMWEpvTTFCdkxlVGVhUTI1cUlMME94T2l2aXBnOGdRSDlJVXdIWU9EVlUweXpBY1ZPS1kzU0Z6YXpPbno4bUJQNlRlTVlsNW1iQi13azZac1dsenQzOTBRYWtQdEpWbXM?oc=5"
-          },
-          {
-            "title": "『ドラクエ』実用性を備えた「スライムタワーのペッパーミル」に注目！「宝箱型の保温保冷バッグ」ほか5プライズが10月順次展開 - Infoseek",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1S0FSWnkwbTdVemVrS3djbG83bEZMN0pHYkJFaW5qa0VLZGFEWS1VVy1paVRJS1lLQmRfUGNaelEtR1A4LU1VUkN3b0dUYnNRMlBCbFZ2SGhtZ3N2ekNn?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "マリオ",
-        "items": [
-          {
-            "title": "覚醒剤を量産容疑で男3人逮捕 マリオやドラえもんの形の錠剤も押収 [神奈川県] - 朝日新聞",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wT3FVODdudl9Eamo3c3hNMFVGYW1aZDJkaVdKa3JUMXgyWGRxaUlxNlBwTmpIZ01MZnF0dXlNdnNlSTc4YlQ3X3B3NTBTeWtHZU93aC1tOEhUQVNEZWtLSDA1aHhQb2s?oc=5"
-          },
-          {
-            "title": "機長が刺され高度１万mで急降下　テロ未遂、マリオが救った180人の命 - ｄメニューニュース",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUHdFeFFMZTJoRVR1bFhWZXRrRFQyUzVsZHJrbmlIa0JETnlZMTd1UDB2eDdROTZpcVpZczJiMDFrQzE1TjdOUFdxeG5WVEVFcnoxRGpPUGxIZ3BmdlhjckgzempKN0FkR1BEeExpME9UdkF1TUo5cEFMSEJ1ajZtMDIzdnFoXzZQaFhYdVo1OHZndjTSAZoBQVVfeXFMT3hmQldWWXkwSGVNQjgyeXRPZi02dkJqdm9qSlJfSWVfTnNlTXAtNXV5MlNMVzM2SzhzMVowWnFvdnZRUkp6NU80NUtwNlNOVW5yWU5QOF8tTlFwZVhNV3VDVG5zVnVGM28zd29zNjh4bXplaEFUeGlDZG9IZmFLV0VUdjE2aVV1WnF3ZTM3X0Z3MjdJclZvcVA4dw?oc=5"
-          },
-          {
-            "title": "スーファミ実機で『スーパーマリオ64』風ゲームを動かした猛者現る スーパーFXで「無理移植」に挑戦（多根清史） - エキスパート - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONzV3NjhrdnpLTTBVTUUtTndVNU83MmtJSDVUSFJ5eUl6R012ak9ESFllVHpUNDZ6NGRrb3I0a3ZDOHhJVWRfUDkxZG15OGpuVnRTSTM2bjNBZW5PVFkyMXNtalZrYWcxRllOWGJSLWs3blBDRUZjYjA5V1hKV3hoaXhiTjZwamhZ?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "アップル",
-        "items": [
-          {
-            "title": "アップルに約8980億円の賠償評決 「iPhone」「Apple Watch」の触覚技術で特許侵害 - Yahoo!ニュース",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB6eVhfTnEtZGVCbENKdWp1TFFMdlg5OTBTUDR1UzhucU55S1NxMWJHRzlLd3R4bXhMMVByX0dyWUM3NHlTM08wcHVlR1oxVC1TLTVoX1FNQnpRNG0wR3ZrVGtWalNxVjFDcnFkb3M5d2x4NE54RVBhR3RMeXVwR0U?oc=5"
-          },
-          {
-            "title": "Apple、Apple Watch Ultra 4を発表 - Apple",
-            "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUllsOXA1UFUwQnRCbXE0T1BTNzlTRFJOMExoZWY1WWdQNHgtUVVIRHVERVdrNkQzNDR2TXVQdHNoanA4WURmM0pQcjd4NUptUmZBVUNwNDBnbjdVai1YVERBQTlMRWNpV0xyeUZxZkJ2aC1CMDJLQXZDTUREeURTdHNn?oc=5"
-          },
-          {
-            "title": "アップル【AAPL】：株価・株式情報 - Yahoo!ファイナンス",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zdy1BbWVMbngtc25KdnZTclVZbTFNZ1h4dVZCeTZ6c2pUM1k2SVFzZTdiaHZqTFFKZ1pvcUFrdjlhMUVjYXRLLWdjTmZ5Y28?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "管理職試験",
-        "items": [
-          {
-            "title": "大津市管理職昇任試験廃止 - 選挙ドットコム",
-            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zT25uc1dTcHUzdGRWdGlHVEZZdXVCbWpmNkZZbEk2RWY2VVVLS2t4dURVRU9kTkpjejUxZGJRYlBEVjdaYWRwT043dFJRZDdiQzNyTlZEM2JqMlBXUEp3?oc=5"
-          },
-          {
-            "title": "35歳主任エンジニア、管理職か専門職かの選択に悩む キャリアの岐路に - 日経クロステック（xTECH）",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nX3VWdHBaT0ozU3hVSXEwdWU0UUUyb0RQSk5WM0M5dXRhSy1STk5xdTZPVVdSMjRjZERGMUE1QkdjMWw2YURHUmF3eFA3VEo3aUYwRFNyTE9CUFBTazJKRk42bVJFYW8?oc=5"
-          },
-          {
-            "title": "管理職におすすめな資格12選｜企業向け人材育成・社員研修サービスのユーキャン - 生涯学習のユーキャン",
-            "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE90cDFVejYwV2RyUWxmMVBsVG5NMlZVS3ZuS3ozQXpIZTltdDB2ME4yRXo5dW1MamZmVU5vVE9EWTFoNVZnS3lOLW5vNXlfU3lQMHJLUmstVXhjMVli?oc=5"
-          }
-        ]
-      },
-      {
-        "name": "X(Twitter) 日本トレンド",
-        "items": [
-          {
-            "title": "#さつまいも好きさんモスにおいで",
-            "link": "https://twitter.com/search?q=%23%E3%81%95%E3%81%A4%E3%81%BE%E3%81%84%E3%82%82%E5%A5%BD%E3%81%8D%E3%81%95%E3%82%93%E3%83%A2%E3%82%B9%E3%81%AB%E3%81%8A%E3%81%84%E3%81%A7"
-          },
-          {
-            "title": "#おうちでポテナゲ最高",
-            "link": "https://twitter.com/search?q=%23%E3%81%8A%E3%81%86%E3%81%A1%E3%81%A7%E3%83%9D%E3%83%86%E3%83%8A%E3%82%B2%E6%9C%80%E9%AB%98"
-          },
-          {
-            "title": "豆腐の日",
-            "link": "https://twitter.com/search?q=%E8%B1%86%E8%85%90%E3%81%AE%E6%97%A5"
-          },
-          {
-            "title": "#ZIP",
-            "link": "https://twitter.com/search?q=%23ZIP"
-          },
-          {
-            "title": "#ブラッサム",
-            "link": "https://twitter.com/search?q=%23%E3%83%96%E3%83%A9%E3%83%83%E3%82%B5%E3%83%A0"
-          },
-          {
-            "title": "Clara",
-            "link": "https://twitter.com/search?q=Clara"
-          },
-          {
-            "title": "振替輸送",
-            "link": "https://twitter.com/search?q=%E6%8C%AF%E6%9B%BF%E8%BC%B8%E9%80%81"
-          },
-          {
-            "title": "Lila",
-            "link": "https://twitter.com/search?q=Lila"
-          },
-          {
-            "title": "きんようび",
-            "link": "https://twitter.com/search?q=%E3%81%8D%E3%82%93%E3%82%88%E3%81%86%E3%81%B3"
-          },
-          {
-            "title": "エグゼイド",
-            "link": "https://twitter.com/search?q=%E3%82%A8%E3%82%B0%E3%82%BC%E3%82%A4%E3%83%89"
-          }
-        ]
-      }
-    ]
-  },
-  {
     "ts": "2026-10-02T14:38:56",
     "feeds": [
       {
@@ -55248,6 +54969,285 @@
           {
             "title": "阿久津先生",
             "link": "https://twitter.com/search?q=%E9%98%BF%E4%B9%85%E6%B4%A5%E5%85%88%E7%94%9F"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "ts": "2026-12-09T13:48:55",
+    "feeds": [
+      {
+        "name": "はてなブックマーク 人気記事",
+        "items": [
+          {
+            "title": "「無料にしても新規客が来ない」という演劇の集客難に、何度も集客に失敗してきたマジシャンが回答したら、有料レベルのマーケティング講座になっていた",
+            "link": "https://togetter.com/li/2780519"
+          },
+          {
+            "title": "純文学新人賞における「金原ひとみ問題」を問う｜中埜綾子　なかのあやこ",
+            "link": "https://note.com/ayako_nakano/n/n9df5f5a272b3"
+          },
+          {
+            "title": "「私的訓練」で死亡の２０代自衛隊員、指導役に「やめたい」と伝える…遺族証言・過去に参加し骨折も",
+            "link": "https://www.yomiuri.co.jp/national/incident/20261208-GYT1T00345/"
+          },
+          {
+            "title": "最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない - Qiita",
+            "link": "https://qiita.com/yuyanz/items/c6b957ed738457b2057e"
+          },
+          {
+            "title": "自分のエージェントは，自分で作ってほしい．｜落合陽一",
+            "link": "https://note.com/ochyai/n/n6dbd84e7de99"
+          }
+        ]
+      },
+      {
+        "name": "東北地方のニュース",
+        "items": [
+          {
+            "title": "東北地方の過去の天気(実況天気・2026年12月) - tenki.jp",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtMnBOYXJ3Nk55VmRFU3puZ2lPMjFtUWRCYklwRS1ma1JSWHg1QTlaVlRsZkhObHFOMG1SV2lvMVRld1JwWDA4ZGlhUmYydHk3X0E?oc=5"
+          },
+          {
+            "title": "【2週間気温予報】東北地方、関東甲信地方、北陸地方の向こう2週間の気温は平年並か高い予報...北海道地方、東海地方、西日本、沖縄・奄美の気温は？ 気象庁 - TBS NEWS DIG",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hMVVCY2pBN3VMVHQ3dk95YUlQeTRyVFRfOExzdlAteWEwWkJYYWdaSEcxSUZkUUhEVVZJOUdZcjgtb3dhSDFRc2F5QXZhejBwUTZKck91YXpBZw?oc=5"
+          },
+          {
+            "title": "【2週間気温予報】東北地方、関東甲信地方、北陸地方の向こう2週間の気温は平年並か高い予報...北海道地方、東海地方、西日本、沖縄・奄美の気温は? 気象庁（テレビユー山形） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlUllKUU1wbmFhRDk2cjA2bVhyUVdOXzMxWEpNaXhwRDRkMFd4ZkZQcUV4UEwtX0hUTDcwMnZDVjNfOTV2enhTYkdMQ1d0Q2JGQjRkeklFZi1vXzU1S3duV0JHVHRWLUtRaW12MjR0ZkZheEpkTXlfZEYzUWR3S3c?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "宮城県のニュース",
+        "items": [
+          {
+            "title": "【宮城県】12/9の天気予報 - FNNプライムオンライン",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1XMGNtcWRaVE9UMk10bmZ3YVBBTFhwRm1sWVAyTXdFNTVzaHpvM2RZbFBPbHViZDhiYVdTSURJOVl1SllyazdXTmYyaVRaZw?oc=5"
+          },
+          {
+            "title": "車の水没を防ぐ 宮城県がアンダーパス５カ所にエア遮断機を設置へ - khb東日本放送",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zekZVejJicUFib0RwR3lMQVduSnJrdlBjZVJHczBjSGN4TW9lb0ZxbU10ZmwwWUdwelFIY3MwcW5qZ2RGNnN5emQ2WEg4Vms?oc=5"
+          },
+          {
+            "title": "【宮城県】12/9の天気予報（FNNプライムオンライン（フジテレビ系）） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80YWlXWkkzYkx3RkF5Y2stNjJibGlnc21jTFpDbnFIU0tSZjB1NG9JZUNaaTdjQ1R4Nmc3T1ZTUWdxMjQwQTBnYWNpZ3c4VUR5d0JSSlBSMTc0ZXhIMGF1LUdSdzQ0WUlWaXNBSS1sOUdleENvSndlcWh5LXRCdUk?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "仙台市のニュース",
+        "items": [
+          {
+            "title": "同志社大学の創設者・新島襄が仙台に開いた「東華学校」とは？仙台一高・仙台二華のルーツを伝える記念碑が五橋公園に移転 - TBS NEWS DIG",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1qc2p5b0Z1c2JKQnlWN0IwZHVvNm5ORG9WZ2IxWGlraGRSblRPUVFUbFdDYjdIeDUzUVdIOS13RjlELVNQZTBZYW1JZ0RiZGhGNzNiOEFrNGJuZmlxaUhvSQ?oc=5"
+          },
+          {
+            "title": "仙台一高、二華中高のルーツ「東華学校」の理念刻む碑、五橋公園でお披露目 - 河北新報オンライン",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1xbjZ2RmJPSmdSaGEtb0w5V3dZMlFOeUl0N1VOODlnbFFiZnJxdVluWGktazhUSG5STTl4RDNSRkl6UmNoYzFyUm8xUGlTdDdYLVBCYlRtQzhZcDg?oc=5"
+          },
+          {
+            "title": "同志社大学の創設者・新島襄が仙台に開いた「東華学校」とは?仙台一高・仙台二華のルーツを伝える記念碑が五橋公園に移転 - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5LYWI3Y0R2QTdkSC1RRE1tcXJCZTVNVzE4djVHTlVsTTkzV1B6Tkc2d1RNR0FlcFJBTmNWN1BoTkRkV3J3enZUbkFnVHFiUmMyT1hqbC02Q3RMdmE4NncySGVBdHdLT2tLdFBuVUIyNlNwakdKQW9xVUZ1QVZGaVE?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "名取市のニュース",
+        "items": [
+          {
+            "title": "行政サービス デジタル活用 名取市とソフトバンクが協定 - 河北新報オンライン",
+            "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMjFxQ1JzN3BONXBUSV9mMEpVUzBheTkxdlFPSzJrdWpkUE0xQ1o1Z08zY3FCbkk0R3F5VXJZZ3Exb0Z5LWNOTFpjYWJmckE5SG8xd0oxVkcwc2s?oc=5"
+          },
+          {
+            "title": "宮城県で最大震度1の地震 宮城県・名取市、亘理町 - TBS NEWS DIG",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ycWtJazRfaVB6bU9ndzFGTWtYRFZZcFI3MGhpc2lIWkdjeUZla2kyYkFmMGQ0ZUxjRE9xYnI3VkRaZ1BQajBPUGNFWE9QSE1xMXp6R2s3MA?oc=5"
+          },
+          {
+            "title": "宮城県で最大震度1の地震 宮城県・名取市、亘理町（TBS NEWS DIG Powered by JNN） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwT0Z5UjVxbExrQUdOa2FwUmNoRE5vSUlUMzlfb0VHQ1hMcVdvUjZrWHA0RXhGSmJwU25TQ3RrUkEwT1VBS2JXRDUzS3RQVHBUX0VJdVhVcVU5MEc5OF94emZ0cE1uQl9Pek9nS3p4MmZZbExGNlJVMWM5QngxR2s?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "八幡平市のニュース",
+        "items": [
+          {
+            "title": "“あおり運転”繰り返し運転手に暴行か 無職の男（宮城・仙台市）を逮捕 八幡平市の東北自動車道を走行中 岩手県 - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xcjh0ZjM2M1RKcFhZUUhhUXRJVkdoYlRzZ3h3N2xtVHYxdzI2NV9vclpKLXhjVkRDenQ3NFZhaGpYMUZWWmRIbEpFRy03VmJmRlBjRUZVZm5VMkw5YlpVSDVqMVJNQ3JuLWhKekQ5SzBGSjl6dkp4VXdZa19BT2M?oc=5"
+          },
+          {
+            "title": "県外入学者の住居に温泉郷ペンション活用へ 平舘高支援で八幡平市 - 岩手日報",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HcUVNWHdxRzYzZHhhRzlHbm1ubWJNRTEyQ0g3NWRYYjVjNUY0cEhQaXJsTGdRYXdfX2NaWk5LZjQtdWxSUU9wNHR0eTdsWFZWQTlSTVktVnppRUdkemZVVQ?oc=5"
+          },
+          {
+            "title": "“あおり運転”繰り返し運転手に暴行か 無職の男（宮城・仙台市）を逮捕 八幡平市の東北自動車道を走行中 岩手県 - FNNプライムオンライン",
+            "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1GLU1YVlFHMW0zcEV3Q0JhQTV0V3F1MmpkWW4zdERGNVp0Q3oyZUtQX3JIZWJPVlVYX2t1SncwRTRfVGlubGYyQ1hqcnlYdw?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "停電情報",
+        "items": [
+          {
+            "title": "滋賀県東部で一時約570軒が停電 - 京都新聞デジタル",
+            "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aT0VSclZMdlc4SmZFbjFsR0dUbnA1T09IZ1A4RUphV0trNnM0Uk05MTdZaEZtYndLNFVTNURKOXJDcjdtNXBJWV9idlNpY0xzQ1BkRTQwbDU?oc=5"
+          },
+          {
+            "title": "小柳ルミ子 突然の停電に大あわて「４：４５からバルサｖｓマンＣのＣＬ大一番が…」（東スポWEB） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JU3VlNzNrNFZmMUdOV2ljcXJXMkpZdTllVlJKWFM2SkJ5dGtPX0VYcklVYlZBaEdtY1AtOFVvTDJfZFpkeHVCb2F6cFgybGVZdDZ1MHNGcWRMVXExNGtuMjZIYklZT2NaVjBvcnFCNkRXSjVER2FuQ0VFdVpmOFU?oc=5"
+          },
+          {
+            "title": "ウクライナ2都市で全域停電、ロシアがエネ施設攻撃強化 - Reuters",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZVA0Z1NmcjlvVmVtMzlLTWE5WjN2dTdVM0R5bFZCdmNFNTRYSWJiaWFkbkFUdG5HZUVvaF9iZnVhYjQ3cXFVTFpKdWM2bXNzanJuLU5BUDJRM1FxREtGSGY1RU14QWdkUTZfNm0tVlotYjR6am55b0c2aXMzUVU5LTZmQjQ0Zw?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "電柱・配電",
+        "items": [
+          {
+            "title": "植物絡んだ電柱の写真送って 停電要因発見へ中国電力ネットワーク - 山陽新聞",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9UV2Z2VngwZEJyMGxpUjlYTUtTLVVtemYtVWg1YVhNcDlyZmJJbkwwNi1HWGg1WXR6OE5JS0ZleGpkRHEtNUljS3ZYZEtLSXVneFBkVzQxODRzWnJmUDR2QzdjUGh0VVREWF9RcF9R?oc=5"
+          },
+          {
+            "title": "「カーブミラーか電柱かと思った」重傷ひき逃げ事件で会社役員の男を逮捕＜新潟＞ - 新潟ニュース NST",
+            "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9YUXV2UVpkZk16LVVZTnRWaEx1SmFKbk5vY3hpblNDcjVDOHRzMzFtOEFNdHRtMnloQi1KNlhEZy1CVlZHdmNOSjVBUmpZQ1BWeUM3X0hWeXBuZGg3TzRv?oc=5"
+          },
+          {
+            "title": "送配電市場は2035年に3671億米ドルへ拡大、CAGR 4.1％で進む電力インフラの高度化と次世代送配電網への戦略的投資機会 - Newscast.jp",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9WNXViM1VqdHVPeGJQN1hFMGVZMTVCQ3l2OHZ4ejAxbkpEeS05VnQxSFVzbjgzeWR4eFRYdVU4LVl0aEMxUGtRLXNFbjRNZEE?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "東北電力",
+        "items": [
+          {
+            "title": "女川原発の転落死亡事故で東北電力が住民に再発防止を説明＜宮城＞（ミヤギテレビ） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBidmtaVVBWU3JOb1RtS0pabl9fUldYbWJnYnpCWGlveDl0bnpoVE9qSFRPYk1Nb2Ryb2h3MWlFS21la3FaVk9xSE1PcklVVzhYdm0tUmc1MjFWSTZTLUpkOU45b0h0aXVlV0dVODZnY0hKSDVFVElTUC0xemRXREk?oc=5"
+          },
+          {
+            "title": "解体工事が進む秋田火力発電所 紅白の煙突、日に日に短く… - 秋田魁新報電子版",
+            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1sZWctSThLUDl3TDh3VUdXQ2s0STNQN0cxejcxZjU1VXh2ZDRTempUVnltNHB0ajNCbGJ1Q0wyNktuUzlEVTl3UGJTbDZVeWprNTh6U0FLbDVyRkFFVUFaelF3?oc=5"
+          },
+          {
+            "title": "東北電力が女川原発の地元3500世帯へ「こんにちは訪問」 再稼働2年の近況と転落死亡事故の再発防止策を直接説明 宮城・石巻市 - TBS NEWS DIG",
+            "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EV1JuUjFuaHlkVG15YU92VGtNQTd4THB4TmRSSHZUUmRpdUlEWVVEelNvOTdCSDgxd2VDWEg2N3R2d1ZKdmE2UW4wUnVROV9IUGVoRkFoSkpLT0YzTGlaUQ?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "ドラゴンクエスト",
+        "items": [
+          {
+            "title": "『ドラクエ』バッグがオシャレ！スライムやドット絵の総柄デザイン4種 - インサイド",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HSXByUTk0V0ZVRGM5OXZCUWxOMDRKNGZIUlIyNkp5bDFCVzdaNS1pS1ZXc3FiS3hDdVJrdzNyWmZRcEhFQjB2aHJmTm1nUWQzclRkNGk2SjZ6amE2MWRacjNCelJ1akk3RXc?oc=5"
+          },
+          {
+            "title": "サントリー×『ドラクエ』コラボに注目！モンスター9体の「ボトルキャップ」を数量限定で配布（インサイド） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91d0VKcTFOTG5jVndSU2ZwZC1XdzV2S3I2RE5OUVp5bTZiRUtZNGRUYlZWSTVQTnZFUTlsZkZlN3h5UnB2Tm1VRmUtb2M5T3loOXBqTUZNdFlBZFVITmVwNjJvdGNzZ0NxczFyYWN1VmNCODFjNm1sdFo3TVN6X1E?oc=5"
+          },
+          {
+            "title": "しまむらパークで『ドラクエ』グッズがオンライン販売！モンスターの生態を再現したフィギュア全9種、「ライムスライム」などのメタリックアイテムも（インサイド） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SaVZzT0xhcjlxVUhFNGxkc3RsTTkxVU0zY2trYWFaZUlzS2ZKZkZFc3hjbGNVZk15RzY5SU5HZGNLbDJqYlNlQktPZVZLTWRYZTNrdy1xQXhTTVk3VFhBZXMwMXZncm5pclotbFBLLWljNkZTelIwcnNNN0g0cWc?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "マリオ",
+        "items": [
+          {
+            "title": "猫が個性的なキャットタワーに入ったら⇨「おやゆび姫みたい」「スーパーマリオの敵キャラ！」と話題に（ハフポスト日本版） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5WZzhOZktxR3lvMS16bkxSWGwwR3RRcjBEQU1rSV90UnZlM3ViNmhoWlhBUzVuLXZFc3hybVdBNnZlM3p0SW5xdlJ3TlNkaXc0U3k3THBydzgzcGRBMVUyNElZSnJDV1AxeXdKXzdWT0RYV2ZSODk5bHVGazhkbkE?oc=5"
+          },
+          {
+            "title": "『マリオカートDS』が発売された日。シリーズ初となるオンライン対戦で大盛り上がり！ まさかの“ロボット”参戦にも驚き【今日は何の日？】 - ファミ通",
+            "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZQTNpOEFPMVo0MWEwaXBwV0hrR2ZxazJfNGRGYWRwaWpoUFpEMDlBOVFnQ1pUSnpPNnRfSkhLWjU0alZ5MkQ4LWFLd2Z1bDNhREhjQk5Daw?oc=5"
+          },
+          {
+            "title": "お部屋にテレサとクリボーがやってくる！『スーパーマリオ』より、センサーライトと特大サイズぬいぐるみが登場！ - 電撃ホビーウェブ",
+            "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82UVNJNVpYdHlIMkdEWTVrSFRPcmhMc3BUYS03bHJYWnVOMnl5OXdXNkVwUG5heDdQLTgxb01uaG1fbXdKZThVWXVmRTVGQVE1?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "アップル",
+        "items": [
+          {
+            "title": "アップルの複数サービスで障害 App Store、Apple Musicなど利用できず（アスキー） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYZGxLZkFkbnB2VHNMTXQycEJ6LTc2eFdWaXRIREo3d1V3VkdWSmM3QmJQd1I2d2dzaE1rS283UW5lVmNDRThRTkZFRDVNVEx3bTdtSHRBdHYzQ0FSZ0RLMnNfWmJkZkdVdkx0cFI2Y19qNV9FSkNJZHd1Q1BENGc?oc=5"
+          },
+          {
+            "title": "「Apple HomeView」レビュー：熱心なアップルファン向けのスマートディスプレイ - WIRED.jp",
+            "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PWGdrdlg3OFZOLVplS3pDMmEwaE1BNWQ5RG9aOWRGUVUtOXNvbWtWcHY4R2VCRUNLVWZHQWphSW0tWGJRdWt3LXBpOFp3WVNXTmJPU05RMkJ2Zw?oc=5"
+          },
+          {
+            "title": "新しい(RED)製品のコレクションを発表 - Apple",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSG4yQlFFb3Zqc3NEY0FjdjRwS05EVEFkSU9DX3BIR1NIaTJBeUFWd2ttOWlrY0E3Y0lrMGlJdWhEa2J3ZkpReW44bncyMjJXZ05zZTVnZkp5VDJQelFPME9JM2sxYVBnVXRFTEhMYm1paS1aQklxMk9BV01OSUxGX3YzMU9sRWZ5TnlhNTdvT2ZRUGlKSkE?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "管理職試験",
+        "items": [
+          {
+            "title": "大阪・寝屋川市、採用試験で公務員の管理職経験者枠 26年度後期設定 - 日本経済新聞",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SbWowYzVMaWt6S0pWYjJ5WXFjZlUtLWZmMm91RjNxN3hqOVBtUWtlUjQzdXB6aWdXQVdmQldNUTJZbXdGUHBnb3VTa3BHQmNKMVVsMkpRLTRLTlp5OGVxckhMLWwxS1NPOUVKVA?oc=5"
+          },
+          {
+            "title": "都教委、管理職選考簡素化を検討 マネジメント重視、幅広く経験（共同通信） - Yahoo!ニュース",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11bHoxUl9ob0RlQ3JOS3R6V1hXdWFPVVloVjdEbDJKV0xuNW1PLXg2MFVROUpmXzdYS09HZXBxdGtmNHpiMjVaQ1dLSGpDZTdzZ0Job2tacEMzUUMtei1KYmVlNHJPTVVBUW1qN2FrVi0wOTJOd3Y5bXgtUU1VN3c?oc=5"
+          },
+          {
+            "title": "民間・行政経験の機会増 都教委、人材確保へ管理職選考見直し - 日本教育新聞電子版 NIKKYOWEB",
+            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BMUpCZUFHRFdNbGx6ak1jUkI2TWU2NGRSOGRfYy01RWZlNmo5MFFWRmN4Z2NZX3FOZkVMME0wLXpkN0tuS3RjRXB5MF9zU2E0bmZJ?oc=5"
+          }
+        ]
+      },
+      {
+        "name": "X(Twitter) 日本トレンド",
+        "items": [
+          {
+            "title": "サティスファクション12K",
+            "link": "https://twitter.com/search?q=%E3%82%B5%E3%83%86%E3%82%A3%E3%82%B9%E3%83%95%E3%82%A1%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B312K"
+          },
+          {
+            "title": "#きんぐの北海道グルメどっち派",
+            "link": "https://twitter.com/search?q=%23%E3%81%8D%E3%82%93%E3%81%90%E3%81%AE%E5%8C%97%E6%B5%B7%E9%81%93%E3%82%B0%E3%83%AB%E3%83%A1%E3%81%A9%E3%81%A3%E3%81%A1%E6%B4%BE"
+          },
+          {
+            "title": "インフェルニティ",
+            "link": "https://twitter.com/search?q=%E3%82%A4%E3%83%B3%E3%83%95%E3%82%A7%E3%83%AB%E3%83%8B%E3%83%86%E3%82%A3"
+          },
+          {
+            "title": "#VIVANTポテトチップス12K",
+            "link": "https://twitter.com/search?q=%23VIVANT%E3%83%9D%E3%83%86%E3%83%88%E3%83%81%E3%83%83%E3%83%97%E3%82%B912K"
+          },
+          {
+            "title": "#ファミマルプレミアムでご褒美",
+            "link": "https://twitter.com/search?q=%23%E3%83%95%E3%82%A1%E3%83%9F%E3%83%9E%E3%83%AB%E3%83%97%E3%83%AC%E3%83%9F%E3%82%A2%E3%83%A0%E3%81%A7%E3%81%94%E8%A4%92%E7%BE%8E"
+          },
+          {
+            "title": "#ドクペ愛12K",
+            "link": "https://twitter.com/search?q=%23%E3%83%89%E3%82%AF%E3%83%9A%E6%84%9B12K"
+          },
+          {
+            "title": "私のボカロ年齢",
+            "link": "https://twitter.com/search?q=%E7%A7%81%E3%81%AE%E3%83%9C%E3%82%AB%E3%83%AD%E5%B9%B4%E9%BD%A2"
+          },
+          {
+            "title": "厚切りラムタン",
+            "link": "https://twitter.com/search?q=%E5%8E%9A%E5%88%87%E3%82%8A%E3%83%A9%E3%83%A0%E3%82%BF%E3%83%B3"
+          },
+          {
+            "title": "#Jagabeeでほっこり",
+            "link": "https://twitter.com/search?q=%23Jagabee%E3%81%A7%E3%81%BB%E3%81%A3%E3%81%93%E3%82%8A"
+          },
+          {
+            "title": "ボカロ曲",
+            "link": "https://twitter.com/search?q=%E3%83%9C%E3%82%AB%E3%83%AD%E6%9B%B2"
           }
         ]
       }
